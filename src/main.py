@@ -14,7 +14,7 @@ def run_once() -> None:
     try:
         init_db(conn)
         inserted = insert_listings(conn, records)
-        build_all_artifacts(conn, scraper.scraped_at)
+        build_all_artifacts()
     finally:
         conn.close()
 
