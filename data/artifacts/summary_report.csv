@@ -1,0 +1,13 @@
+metric,value
+total_rows,168
+unique_listings,84
+scrape_runs,2
+first_scrape,2026-07-03 12:18:39+00:00
+last_scrape,2026-07-03 12:24:43+00:00
+mean_price,55496.3
+median_price,56500.0
+min_price,15000
+max_price,98500
+mean_area,23.37
+median_area,23.45
+mean_price_per_m2,2410.78
